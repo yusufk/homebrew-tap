@@ -4,7 +4,7 @@ cask "zoomacit" do
 
   url "https://github.com/yusufk/ZoomacIt/releases/download/v#{version}/ZoomacIt-v#{version}.dmg"
   name "ZoomacIt"
-  desc "ZoomIt-style screen zoom, draw, and annotation tool for macOS"
+  desc "ZoomIt-style screen zoom, draw and annotation tool"
   homepage "https://github.com/yusufk/ZoomacIt"
 
   depends_on macos: :sequoia
@@ -16,7 +16,7 @@ cask "zoomacit" do
   end
 
   zap trash: [
-    "~/Library/Preferences/net.07jp27.ZoomacIt.plist",
     "~/Library/Application Support/ZoomacIt",
+    "~/Library/Preferences/net.07jp27.ZoomacIt.plist",
   ]
 end
